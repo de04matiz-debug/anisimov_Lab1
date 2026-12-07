@@ -132,7 +132,7 @@ double GasNetwork::shortestPath(int source, int sink, const std::unordered_map<i
     std::vector<int>& path) const
 {
     path.clear();
-    const double infinity = std::numeric_limits<double>::infinity();
+    constexpr double infinity = std::numeric_limits<double>::infinity();
     std::unordered_map<int, std::vector<int>> outgoing;
     for (const auto& [pipeId, connection] : connections)
         outgoing[connection.inletId].push_back(pipeId);
